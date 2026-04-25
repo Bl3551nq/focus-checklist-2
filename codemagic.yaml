@@ -37,7 +37,7 @@ workflows:
     publishing:
       email:
         recipients:
-          - your-email@gmail.com     # ← change this to your email
+          - blessingoluwaga68@gmail.com     # ← change this to your email
         notify:
           success: true
           failure: true
