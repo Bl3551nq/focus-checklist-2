@@ -16,6 +16,10 @@
         android:hardwareAccelerated="true"
         android:windowSoftInputMode="adjustResize">
 
+       <meta-data
+    android:name="flutterEmbedding"
+    android:value="2" />
+
         <!-- Flutter activity -->
         <activity
             android:name=".MainActivity"
